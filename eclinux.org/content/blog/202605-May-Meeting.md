@@ -9,9 +9,9 @@ summary = "This is our monthly meeting notes post. You will find the topics disc
 +++
 ## Business Items
 
-Cancelling June meeting due to vacation schedules.
+Cancelling June and July meetings due to vacation schedules and work travel.
 
-**Next Meeting:** July 13, 2026 @6PM
+**Next Meeting:** August 10, 2026 @6PM
 
 **Location:** Beachside Church
 
