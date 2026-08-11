@@ -17,10 +17,7 @@ summary = "This is our monthly meeting notes post. You will find the topics disc
 
 Items discussed:
 
-<figure style="text-align: center; margin: 1.5rem 0;">
-	<img src="/img/blog/eclinux-20260810.jpg" alt="August 2026 meeting photo" style="max-width: 100%; height: auto; display: inline-block;" />
-	<figcaption>Not a bad sized screen. :)</figcaption>
-</figure>
+<img src="/img/blog/eclinux-20260810.jpg" alt="August 2026 meeting photo" style="max-width: 100%; height: auto; display: inline-block;" />
 
 Thanks to those of you that came to the meeting to get us back on track
 with our monthly meetings. We had some great discussions around AI, Proxmox,
