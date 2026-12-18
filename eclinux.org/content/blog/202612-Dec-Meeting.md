@@ -10,7 +10,7 @@ summary = "December meeting notes for the Emerald Coast Linux Users Group, featu
 
 ## Business Items
 
-**Next Meeting:** Monday, January 11, 2027
+**Next Meeting:** Monday, February 8, 2027
 
 ## Main Discussion
 
